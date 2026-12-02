@@ -16,7 +16,8 @@ PRODUCT_USE_DYNAMIC_PARTITIONS := true
 $(call inherit-product, $(SRC_TARGET_DIR)/product/emulated_storage.mk)
 
 # Add common definitions for Qualcomm
-$(call inherit-product, hardware/qcom-caf/common/common.mk)
+PRODUCT_BOARD_PLATFORM := blair
+TARGET_BOARD_PLATFORM := blair
 
 # Overlays
 PRODUCT_ENFORCE_RRO_TARGETS := *
@@ -25,9 +26,6 @@ PRODUCT_PACKAGES += \
     FrameworksResCommon \
     FrameworksResProduct \
     FrameworksResTarget \
-    LineageApertureAppCommon \
-    LineageSdkOverlayCommon \
-    LineageSettingsProviderOverlayCommon \
     NcmTetheringOverlay \
     SettingsProviderResCommon \
     SettingsResCommon \
