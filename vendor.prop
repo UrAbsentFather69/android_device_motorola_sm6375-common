@@ -7,7 +7,7 @@ debug.sf.disable_client_composition_cache=0
 debug.sf.early.app.duration=13666666
 debug.sf.early.sf.duration=10500000
 debug.sf.earlyGl.app.duration=13666666
-debug.sf.earlyGl.sf.duration=16600000
+debug.sf.earlyGl.sf.duration=12500000
 # HWUI only creates ADPF hint sessions when this is set (its built-in
 # default is false). Without it, apps got no per-frame boost from the
 # Pixel power HAL; only SurfaceFlinger and SystemUI held sessions.
@@ -25,7 +25,7 @@ debug.sf.late.sf.duration=10500000
 debug.sf.predict_hwc_composition_strategy=1
 debug.sf.scroll_boost_refreshrate=120
 debug.sf.supports_desired_transition_mode=1
-debug.sf.touch_boost_refreshrate=90
+debug.sf.touch_boost_refreshrate=120
 debug.sf.treat_170m_as_sRGB=1
 debug.sf.use_phase_offsets_as_durations=1
 debug.stagefright.c2inputsurface=-1
