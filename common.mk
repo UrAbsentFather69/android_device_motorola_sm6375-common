@@ -402,3 +402,5 @@ PRODUCT_COPY_FILES += \
 PRODUCT_PACKAGES += CarrierConfigOverlaySm6375
 
 PRODUCT_PACKAGES += TelephonyOverlaySm6375
+-v PRODUCT_SOONG_NAMESPACES += hardware/qcom/wlan/qcwcn/wpa_supplicant_8_lib
+PRODUCT_SOONG_NAMESPACES += hardware/qcom/wlan/qcwcn/wpa_supplicant_8_lib
