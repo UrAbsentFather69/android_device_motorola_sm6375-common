@@ -5,9 +5,6 @@
 
 # Partitions
 PRODUCT_PACKAGES += \
-    vendor_bt_firmware_mountpoint \
-    vendor_dsp_mountpoint \
-    vendor_firmware_mnt_mountpoint \
     vendor_fsg_mountpoint
 
 PRODUCT_USE_DYNAMIC_PARTITIONS := true
@@ -328,8 +325,8 @@ PRODUCT_PACKAGES += \
 PRODUCT_PACKAGES += \
     qcrilNrDb_vendor
 
-PRODUCT_BOOT_JARS += \
-    telephony-ext
+# PRODUCT_BOOT_JARS += \
+#     telephony-ext
 
 # Thermal
 PRODUCT_PACKAGES += \
@@ -404,3 +401,7 @@ PRODUCT_PACKAGES += CarrierConfigOverlaySm6375
 PRODUCT_PACKAGES += TelephonyOverlaySm6375
 -v PRODUCT_SOONG_NAMESPACES += hardware/qcom/wlan/qcwcn/wpa_supplicant_8_lib
 PRODUCT_SOONG_NAMESPACES += hardware/qcom/wlan/qcwcn/wpa_supplicant_8_lib
+
+# Prebuilt 6.1 Kernel
+PRODUCT_COPY_FILES += \
+    device/motorola/fogos-kernel/6.1/Image:kernel

@@ -213,3 +213,10 @@ DEVICE_MANIFEST_FILE += $(COMMON_PATH)/manifest_radio.xml
 $(call soong_config_set,rmnetctl,old_rmnet_data,true)
 
 TARGET_SYSTEM_PROP += $(COMMON_PATH)/system.prop
+
+
+# Wire QTI legacy audio feature flags to Soong (AOSPA does not auto-map AUDIO_FEATURE_ENABLED_*)
+$(call soong_config_set,qtiaudio,feature_gef_support,true)
+$(call soong_config_set,qtiaudio,feature_instance_id,true)
+$(call soong_config_set,qtiaudio,feature_gki,true)
+$(call soong_config_set,qtiaudio,feature_hal_v7,true)
