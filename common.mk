@@ -64,15 +64,12 @@ PRODUCT_COPY_FILES += \
 
 $(call soong_config_set,android_hardware_audio,run_64bit,true)
 
-# Shared legacy APR/Q6 primary HAL for the stock ADSP
-# PRODUCT_PACKAGES += \
-#     android.hardware.audio@7.1-impl \
-#     android.hardware.audio.effect@7.0-impl \
-
+# Audio HAL (HIDL 7.1 + SoundDose required by Android 17 audiohalservice)
 PRODUCT_PACKAGES += \
     android.hardware.audio@7.1-impl \
     android.hardware.audio.effect@7.0-impl \
     android.hardware.audio.service \
+    android.hardware.audio.sounddose-vendor-impl \
     android.hardware.bluetooth.audio-impl \
     audioadsprpcd \
     audio.bluetooth.default \
