@@ -6,3 +6,8 @@ not_recovery(`
 
 # Settings reads the compressed-RAM statistics exposed by zram.
 allow system_app sysfs_zram:file r_file_perms;
+binder_call(system_app, hal_bootctl_default)
+binder_call(system_app, hal_health_default)
+binder_call(system_app, hal_memtrack_default)
+binder_call(system_app, vendor_hal_gnss_qti)
+binder_call(system_app, vendor_hal_identity_qti)
