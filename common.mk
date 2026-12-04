@@ -70,6 +70,8 @@ PRODUCT_PACKAGES += \
     android.hardware.audio.effect@7.0-impl \
     android.hardware.audio.service \
     android.hardware.audio.sounddose-vendor-impl \
+PRODUCT_PACKAGES += \
+    audio.primary.sm6375
     android.hardware.bluetooth.audio-impl \
     audioadsprpcd \
     audio.bluetooth.default \
