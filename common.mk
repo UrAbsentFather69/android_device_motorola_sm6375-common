@@ -64,11 +64,10 @@ PRODUCT_COPY_FILES += \
 
 $(call soong_config_set,android_hardware_audio,run_64bit,true)
 
-# Shared legacy APR/Q6 primary HAL for the stock ADSP.
+# Shared legacy APR/Q6 primary HAL for the stock ADSP
 PRODUCT_PACKAGES += \
-    audio.primary.sm6375
-PRODUCT_VENDOR_PROPERTIES += ro.hardware.audio.primary=sm6375
-PRODUCT_SOONG_NAMESPACES += hardware/qcom-caf/fogos-legacy-audio
+    audio.primary.sm6375 \
+    android.hardware.audio.sounddose-vendor-impl
 
 PRODUCT_PACKAGES += \
     android.hardware.audio@7.1-impl \
