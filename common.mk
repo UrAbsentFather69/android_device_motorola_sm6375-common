@@ -65,9 +65,9 @@ PRODUCT_COPY_FILES += \
 $(call soong_config_set,android_hardware_audio,run_64bit,true)
 
 # Shared legacy APR/Q6 primary HAL for the stock ADSP
-PRODUCT_PACKAGES += \
-    audio.primary.sm6375 \
-    android.hardware.audio.sounddose-vendor-impl
+# PRODUCT_PACKAGES += \
+#     android.hardware.audio@7.1-impl \
+#     android.hardware.audio.effect@7.0-impl \
 
 PRODUCT_PACKAGES += \
     android.hardware.audio@7.1-impl \
