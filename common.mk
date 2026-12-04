@@ -402,3 +402,7 @@ PRODUCT_COPY_FILES += \
 PRODUCT_PACKAGES += CarrierConfigOverlaySm6375
 
 PRODUCT_PACKAGES += TelephonyOverlaySm6375
+
+# Prebuilt Linux 6.1 Kernel Image for packaging
+PRODUCT_COPY_FILES += \
+    device/motorola/fogos-kernel/6.1/Image:kernel
